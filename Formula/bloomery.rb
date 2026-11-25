@@ -13,18 +13,18 @@ class Bloomery < Formula
   on_macos do
     depends_on arch: :arm64
     url "https://github.com/midagedev/bloomery/releases/download/v0.3.17/bloomery-0.3.17-macos-arm64-metal.tar.gz"
-    sha256 "310ac4120e10889df100aaaef1dd93c53bc8db8318de6b1308e3bd51c6760cae"
+    sha256 "103a28b50fec8c5eb651b1e0d7f771b3d2f5225f0d935d020249ae0b6fc2cebf"
   end
 
   on_linux do
     on_intel do
       url "https://github.com/midagedev/bloomery/releases/download/v0.3.17/bloomery-0.3.17-linux-x86_64-cuda-sm86.tar.gz"
-      sha256 "93d51e22bcaf6fa9615874cd74397fc5328b40e2d8de9f985f978c40855db80d"
+      sha256 "3e7cb2e1b71a8f048b32db678bc80aca233e740848eeb8373b6231c16d2fad40"
     end
     # The GB10 (DGX Spark) build: sm_121a PTX, runs on a GB10's GPU only.
     on_arm do
       url "https://github.com/midagedev/bloomery/releases/download/v0.3.17/bloomery-0.3.17-linux-aarch64-cuda-sm121a.tar.gz"
-      sha256 "aa1c9b909b460027c15034b02d7778a265f7baeeb3a610117cb1c843d09ccddf"
+      sha256 "61455f62c80499a5d32ea04b05cc7d8909ed57fbc3869cc5bd9643b92d1cb312"
     end
   end
 
