@@ -19,12 +19,12 @@ class Bloomery < Formula
   on_linux do
     on_intel do
       url "https://github.com/midagedev/bloomery/releases/download/v0.4.6/bloomery-0.4.6-linux-x86_64-cuda-sm86.tar.gz"
-      sha256 "6e9843f6802285ee61fad48d64aff715b19c7329f129d9dae25095b3cca6a17f"
+      sha256 "25be69b491ddbfcc12cb7dee1e7d1e9b214da9f963dfa419a379e3d12a8e4050"
     end
     # The GB10 (DGX Spark) build: sm_121a PTX, runs on a GB10's GPU only.
     on_arm do
       url "https://github.com/midagedev/bloomery/releases/download/v0.4.6/bloomery-0.4.6-linux-aarch64-cuda-sm121a.tar.gz"
-      sha256 "622e7b6ff41bd02789d5964cd0cb4d7a8b5357c098c7f8d5e78208fd1e3c4324"
+      sha256 "4f31b5dc8337df0e9e84a709ddf26e1573ffa181031852160b7fc5d606643868"
     end
   end
 
