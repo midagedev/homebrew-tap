@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
-# The prebuilt archives of one tongs release, one for each OS and CPU: the files of the GitHub release v0.1.3 of the
+# The prebuilt archives of one tongs release, one for each OS and CPU: the files of the GitHub release v0.1.4 of the
 # same repository. The macOS binaries are Developer ID signed and notarized. This file is written by
-# `tools/release/formula.sh 0.1.3 SHA256SUMS` in the tongs repository from that release's own checksum file, never by
+# `tools/release/formula.sh 0.1.4 SHA256SUMS` in the tongs repository from that release's own checksum file, never by
 # hand: a new release is a new file.
 class Tongs < Formula
   desc "Agent harness for OpenAI-compatible servers: a terminal chat and scripted runs"
@@ -11,23 +11,23 @@ class Tongs < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/midagedev/tongs/releases/download/v0.1.3/tongs-0.1.3-aarch64-apple-darwin.tar.gz"
-      sha256 "c94e7d315cb7588cbbc0bb1a56606fdf55ea40630473a6fe0e71f542089253a1"
+      url "https://github.com/midagedev/tongs/releases/download/v0.1.4/tongs-0.1.4-aarch64-apple-darwin.tar.gz"
+      sha256 "2dce29f8018a650c2b12542245a4b00eb07193f17892342e4b4ffc20b8793e7d"
     end
     on_intel do
-      url "https://github.com/midagedev/tongs/releases/download/v0.1.3/tongs-0.1.3-x86_64-apple-darwin.tar.gz"
-      sha256 "a2e88f92758e5b8c646d06d65a7c0c470b2f45cc26e19b7d9ebf8afe5fd46c6d"
+      url "https://github.com/midagedev/tongs/releases/download/v0.1.4/tongs-0.1.4-x86_64-apple-darwin.tar.gz"
+      sha256 "80c1ad36fb724edfe2b9a6b92db483436ffdcba42a578f53ba8fc34b596b9eeb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/midagedev/tongs/releases/download/v0.1.3/tongs-0.1.3-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "78bc4f6e74fc91c0aaa6f156bdc97585b94e9cc64f982b3c07f2e8c5859d2ad0"
+      url "https://github.com/midagedev/tongs/releases/download/v0.1.4/tongs-0.1.4-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7ea1b8d972063d21c75d2edefdc653e3c26e5142a662ef42b8cac85c887091f3"
     end
     on_intel do
-      url "https://github.com/midagedev/tongs/releases/download/v0.1.3/tongs-0.1.3-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5589af165f5216da0385960ef6982c3832a9382e801c1f1d91046d5b48f7c6fe"
+      url "https://github.com/midagedev/tongs/releases/download/v0.1.4/tongs-0.1.4-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9d68e7820054425154e62e082e188ba8c1c4895e2afca0b813ec188c7a6891e6"
     end
   end
 
