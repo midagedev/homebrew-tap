@@ -1,6 +1,6 @@
 cask "gadak" do
-  version "0.24.4"
-  sha256 "db0037e6a5298189cd7088c4a893448b0cda80117d556ff3977db4c7f2096217"
+  version "0.25.0"
+  sha256 "9e829cb936141d767b49c76d7ebdbbfa30b2f2d5b2a9bc258933dbd6cef7448f"
 
   url "https://github.com/midagedev/gadak/releases/download/v#{version}/Gadak-#{version}-arm64.dmg"
   name "Gadak"
