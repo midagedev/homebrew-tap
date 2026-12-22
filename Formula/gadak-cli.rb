@@ -11,7 +11,7 @@ class GadakCli < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/midagedev/gadak/releases/download/v0.25.0/gadak_0.25.0_darwin_amd64.tar.gz"
-      sha256 "b008d1bfb9d83589f4bab9c244753181f3b34c270ff1f20fb649a950e8972cfb"
+      sha256 "2fd07ed900845b50414ac1d46fabccda74ec8d6686123683a2acb5497bc90211"
 
       define_method(:install) do
         bin.install "gadak"
@@ -19,7 +19,7 @@ class GadakCli < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/midagedev/gadak/releases/download/v0.25.0/gadak_0.25.0_darwin_arm64.tar.gz"
-      sha256 "9820852dcb7ae036bca5c4b4e096418ce12584bbc394fa0c0ac93dbf01e5c835"
+      sha256 "3f0e1f0bf4a8a3929d3318eeaaf204ab9026fadfe11435bc9220d5d5462efdb4"
 
       define_method(:install) do
         bin.install "gadak"
@@ -30,14 +30,14 @@ class GadakCli < Formula
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/midagedev/gadak/releases/download/v0.25.0/gadak_0.25.0_linux_amd64.tar.gz"
-      sha256 "d98f3e6d0417d587e1e41a3a4c30551f23312cf2e81e45ce0a56cb25901d3ff5"
+      sha256 "273be136c5d9ef8c7c4ac0349ff7aad6e65519ca62b772aa035bc308afdb75ea"
       define_method(:install) do
         bin.install "gadak"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/midagedev/gadak/releases/download/v0.25.0/gadak_0.25.0_linux_arm64.tar.gz"
-      sha256 "6eff965b5e6999bbacf0392df293860b8da61eca6de85c5b0f195de4e3c28f96"
+      sha256 "95e4d6425854fd0459d2e1feb818d722cf1daadc5e9b6a243816d28b8b200cd4"
       define_method(:install) do
         bin.install "gadak"
       end
