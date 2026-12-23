@@ -5,21 +5,21 @@
 class GadakCli < Formula
   desc "Local SQLite mirror of your Jira issues — web UI and agent SQL"
   homepage "https://github.com/midagedev/gadak"
-  version "0.25.0"
+  version "0.25.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/midagedev/gadak/releases/download/v0.25.0/gadak_0.25.0_darwin_amd64.tar.gz"
-      sha256 "2fd07ed900845b50414ac1d46fabccda74ec8d6686123683a2acb5497bc90211"
+      url "https://github.com/midagedev/gadak/releases/download/v0.25.1/gadak_0.25.1_darwin_amd64.tar.gz"
+      sha256 "1156cac6025d2d0cdbb752e2b352ea8203f85ebd34064f1a5351ab5c68495545"
 
       define_method(:install) do
         bin.install "gadak"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/midagedev/gadak/releases/download/v0.25.0/gadak_0.25.0_darwin_arm64.tar.gz"
-      sha256 "3f0e1f0bf4a8a3929d3318eeaaf204ab9026fadfe11435bc9220d5d5462efdb4"
+      url "https://github.com/midagedev/gadak/releases/download/v0.25.1/gadak_0.25.1_darwin_arm64.tar.gz"
+      sha256 "1bbc1020590f97ecd3a746cc5600a981ecd12fe0f0465e913f7b693f870c91c9"
 
       define_method(:install) do
         bin.install "gadak"
@@ -29,15 +29,15 @@ class GadakCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/midagedev/gadak/releases/download/v0.25.0/gadak_0.25.0_linux_amd64.tar.gz"
-      sha256 "273be136c5d9ef8c7c4ac0349ff7aad6e65519ca62b772aa035bc308afdb75ea"
+      url "https://github.com/midagedev/gadak/releases/download/v0.25.1/gadak_0.25.1_linux_amd64.tar.gz"
+      sha256 "a640402f64873881fce22ed811ad9768a2c094b1e37d82f37d2f390dd6ff1508"
       define_method(:install) do
         bin.install "gadak"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/midagedev/gadak/releases/download/v0.25.0/gadak_0.25.0_linux_arm64.tar.gz"
-      sha256 "95e4d6425854fd0459d2e1feb818d722cf1daadc5e9b6a243816d28b8b200cd4"
+      url "https://github.com/midagedev/gadak/releases/download/v0.25.1/gadak_0.25.1_linux_arm64.tar.gz"
+      sha256 "d5c725402c9df4c944c66de6ab224b68304cde83e7589b9e01f88d88528c92bd"
       define_method(:install) do
         bin.install "gadak"
       end
