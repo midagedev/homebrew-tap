@@ -1,6 +1,6 @@
 cask "battle" do
-  version "0.3.3"
-  sha256 "54cb97f5cd6a1dcfa9f622309b52de6619dcbc59564a2a72d6f722a4c847fa09"
+  version "0.3.4"
+  sha256 "5148c25caa3d873eb38afe6474abbe56f98b846aca87319e31b605ddaec3611e"
 
   url "https://github.com/midagedev/battle/releases/download/v#{version}/battle-#{version}-arm64.zip"
   name "battle"
