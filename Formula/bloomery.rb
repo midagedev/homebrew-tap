@@ -7,24 +7,24 @@
 class Bloomery < Formula
   desc "LLM inference server for one workstation: llama-server API, CUDA or Metal"
   homepage "https://github.com/midagedev/bloomery"
-  version "0.4.18"
+  version "0.4.19"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/midagedev/bloomery/releases/download/v0.4.18/bloomery-0.4.18-macos-arm64-metal.tar.gz"
-    sha256 "20e77d957301b6360ff9504f7a3ce576fbd7830e5b9964519bc3e3941ef8fb1f"
+    url "https://github.com/midagedev/bloomery/releases/download/v0.4.19/bloomery-0.4.19-macos-arm64-metal.tar.gz"
+    sha256 "03ceafaf01e9cb8bfb4978aa01509004f5bfe520fcee1cd9bea3ba100ad44294"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/midagedev/bloomery/releases/download/v0.4.18/bloomery-0.4.18-linux-x86_64-cuda-sm86.tar.gz"
-      sha256 "fb786241257c634c3248b1f39c64659d10e3da9184f11b9a7175045527da3aa1"
+      url "https://github.com/midagedev/bloomery/releases/download/v0.4.19/bloomery-0.4.19-linux-x86_64-cuda-sm86.tar.gz"
+      sha256 "fc5ced4482509b69e2e1b9e2861919490833e5eb482064e8db11befd8bf6e8bd"
     end
     # The GB10 (DGX Spark) build: sm_121a PTX, runs on a GB10's GPU only.
     on_arm do
-      url "https://github.com/midagedev/bloomery/releases/download/v0.4.18/bloomery-0.4.18-linux-aarch64-cuda-sm121a.tar.gz"
-      sha256 "ab221cbe25edbf8feaf2ff80c02a237c3f27b02026002c5c59501b23546728aa"
+      url "https://github.com/midagedev/bloomery/releases/download/v0.4.19/bloomery-0.4.19-linux-aarch64-cuda-sm121a.tar.gz"
+      sha256 "0a7fa2558a43e90080c0646f7bf2abf2a77b09025c81e7f4f9632d61b072b615"
     end
   end
 
