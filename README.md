@@ -6,6 +6,7 @@ brew install midagedev/tap/gadak-cli    # CLI only (macOS + Linux)
 brew install midagedev/tap/bloomery     # LLM inference server (Linux x86-64, NVIDIA GPU)
 brew install midagedev/tap/mwoyeo       # live, in-place screen translation (macOS 26+, Apple silicon)
 brew install --cask midagedev/tap/battle   # several coding agents at once, each in a real terminal (macOS 15+, Apple silicon)
+brew install --cask midagedev/tap/tuk      # sci-fi HUD launcher: apps, clipboard, windows, terminal (macOS 15+, Apple silicon)
 brew install midagedev/tap/tongs        # terminal agent for local model servers (macOS + Linux)
 ```
 
