@@ -5,21 +5,21 @@
 class Toktape < Formula
   desc "The black-box tape for local LLM serving"
   homepage "https://github.com/midagedev/toktape"
-  version "0.9.0"
+  version "0.9.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/midagedev/toktape/releases/download/v0.9.0/toktape_0.9.0_darwin_amd64.tar.gz"
-      sha256 "d8c97239a1e07b2524c142ad5ad2c4c445ad252673b54eb65fa2d5ca8b9d223a"
+      url "https://github.com/midagedev/toktape/releases/download/v0.9.1/toktape_0.9.1_darwin_amd64.tar.gz"
+      sha256 "2ac0940a414dc51e6af85cf11444e3e0800c0be1b2c733443d7b025a21bbedc5"
 
       define_method(:install) do
         bin.install "toktape"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/midagedev/toktape/releases/download/v0.9.0/toktape_0.9.0_darwin_arm64.tar.gz"
-      sha256 "7d33a6682c7baa5443e9681412dd10746248ab3ec692917d949a7cd6749980e5"
+      url "https://github.com/midagedev/toktape/releases/download/v0.9.1/toktape_0.9.1_darwin_arm64.tar.gz"
+      sha256 "ea35e5caa4cbcf26f0898b1c59271a9410921a96460a90cf02c979420d377b80"
 
       define_method(:install) do
         bin.install "toktape"
@@ -29,15 +29,15 @@ class Toktape < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/midagedev/toktape/releases/download/v0.9.0/toktape_0.9.0_linux_amd64.tar.gz"
-      sha256 "1bd32b766b23fffcd7ee17565886b0b5582e29f375b02a328b93904e40429acb"
+      url "https://github.com/midagedev/toktape/releases/download/v0.9.1/toktape_0.9.1_linux_amd64.tar.gz"
+      sha256 "cd18e8e8fdfc8eacc4dd69f5085674e28e40fde726a10fca6a200534856c51a9"
       define_method(:install) do
         bin.install "toktape"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/midagedev/toktape/releases/download/v0.9.0/toktape_0.9.0_linux_arm64.tar.gz"
-      sha256 "1462dd169f9322880081563b243ed5a279faa046353c9b4ed0f8f63db3a1e301"
+      url "https://github.com/midagedev/toktape/releases/download/v0.9.1/toktape_0.9.1_linux_arm64.tar.gz"
+      sha256 "778bca0796b624f7c1602440eeec23d85e256d42f5f0753592c3bde0f560b7f6"
       define_method(:install) do
         bin.install "toktape"
       end
